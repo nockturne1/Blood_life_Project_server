@@ -117,6 +117,6 @@ app.put("/api/requests/:id", async (req, res) => {
 
 
 // START SERVER
-// app.listen(port, () => {
-//   console.log("Server running on port", port);
-// });
+app.listen(port, () => {
+  console.log("Server running on port", port);
+});
